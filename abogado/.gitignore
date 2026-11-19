@@ -1,0 +1,10 @@
+node_modules
+dist
+dist-base
+.env
+.env.*
+.vercel
+.hallmark
+
+.vercel
+.env*

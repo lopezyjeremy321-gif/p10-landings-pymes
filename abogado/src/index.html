@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Estudio Jurídico Meridiano | Pide tu consulta en Santiago</title>
+<meta name="description" content="Despacho de abogados ficticio de demostración en Santiago de los Caballeros. Cuéntanos tu situación y te llamamos para orientarte en una primera consulta.">
+<link rel="canonical" href="{{SITE_URL}}/">
+<meta name="theme-color" content="#0f172a">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_DO">
+<meta property="og:title" content="Estudio Jurídico Meridiano | Pide tu consulta">
+<meta property="og:description" content="Demostración: despacho de abogados ficticio en Santiago de los Caballeros.">
+<meta property="og:url" content="{{SITE_URL}}/">
+<meta property="og:image" content="{{SITE_URL}}/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/baskerville-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/publicsans-400.woff2" as="font" type="font/woff2" crossorigin>
+<!--CSS-->
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":["LegalService","LocalBusiness"],"@id":"{{SITE_URL}}/#despacho","name":"Estudio Jurídico Meridiano","url":"{{SITE_URL}}/","description":"Despacho de abogados ficticio de demostración en Santiago de los Caballeros: derecho de familia, laboral, civil y contratos, e inmobiliario.","telephone":"+1 809 555 0177","image":"{{SITE_URL}}/og.jpg","areaServed":{"@type":"City","name":"Santiago de los Caballeros"},"address":{"@type":"PostalAddress","streetAddress":"Calle de la Demostración 48","addressLocality":"Santiago de los Caballeros","addressRegion":"Santiago","addressCountry":"DO"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"09:00","closes":"18:00"}],"makesOffer":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Derecho de familia"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Derecho laboral"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Civil y contratos"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Derecho inmobiliario"}}]},
+{"@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"¿La primera consulta compromete a algo?","acceptedAnswer":{"@type":"Answer","text":"No. Escuchamos tu caso y te decimos si podemos llevarlo."}},
+{"@type":"Question","name":"¿Puedo contar mi caso por teléfono?","acceptedAnswer":{"@type":"Answer","text":"Sí. Llama en horario de atención o usa el formulario."}},
+{"@type":"Question","name":"¿Garantizan un resultado?","acceptedAnswer":{"@type":"Answer","text":"No. Nadie puede garantizar el resultado de un caso."}}]}
+]}
+</script>
+</head>
+<body>
+<a class="skip" href="#consulta">Ir a pedir consulta</a>
+<header class="bar container">
+  <a class="brand" href="/" aria-label="Estudio Jurídico Meridiano, inicio">Estudio Jurídico Meridiano</a>
+  <a class="bar-tel" href="tel:+18095550177">+1 809 555 0177</a>
+</header>
+<main id="main">
+<section class="hero container" aria-labelledby="h1">
+  <div class="copy">
+    <h1 id="h1">Un abogado que te escucha hoy</h1>
+    <p class="lead">Cuéntanos tu situación y te llamamos para orientarte.</p>
+  </div>
+  <form class="consult" id="consulta" data-endpoint="/api/contacto" data-sitekey="{{TS_SITEKEY}}" action="/api/contacto" method="post" novalidate>
+    <h2>Pedir consulta</h2>
+    <div class="pair">
+    <div class="f"><label for="nombre">Nombre</label><input id="nombre" name="nombre" type="text" autocomplete="name" required minlength="2" maxlength="80"><small class="err" id="e-nombre" hidden></small></div>
+    <div class="f"><label for="telefono">Teléfono</label><input id="telefono" name="telefono" type="tel" inputmode="tel" autocomplete="tel" required maxlength="20"><small class="err" id="e-telefono" hidden></small></div>
+    </div>
+    <div class="f"><label for="area">Área del caso</label><select id="area" name="area" required><option value="familia">Familia</option><option value="laboral">Laboral</option><option value="civil">Civil y contratos</option><option value="inmobiliario">Inmobiliario</option><option value="otra">Otra</option></select></div>
+    <div class="f"><label for="mensaje">Tu situación</label><textarea id="mensaje" name="mensaje" rows="3" required minlength="10" maxlength="800"></textarea><small class="err" id="e-mensaje" hidden></small></div>
+    <div class="trap" aria-hidden="true"><label>No rellenar<input type="text" name="sitio_web" tabindex="-1" autocomplete="off"></label></div>
+    <div class="f"><label class="check"><input type="checkbox" name="consentimiento" required><span>Acepto que el despacho use mis datos para responder a esta solicitud. <a href="/privacidad">Aviso de privacidad</a></span></label><small class="err" id="e-consentimiento" hidden></small></div>
+    <div class="ts" data-ts></div>
+    <div class="f-actions">
+      <button class="btn" type="submit">Pedir consulta</button>
+      <!--IF:CAL--><a class="btn btn-quiet" href="{{CAL_URL}}" rel="noopener noreferrer" target="_blank">Reservar hora en el calendario</a><!--/IF-->
+      <!--IFNOT:CAL--><a class="btn btn-quiet" href="tel:+18095550177">Llamar al despacho</a><!--/IFNOT-->
+      <!--IF:WA--><a class="btn btn-quiet" href="{{WA_URL}}" rel="noopener noreferrer" target="_blank">Escribir por WhatsApp</a><!--/IF-->
+    </div>
+    <p class="status" role="status" aria-live="polite" data-status></p>
+    <noscript><p class="status">Sin JavaScript el formulario no se envía. Llama al +1 809 555 0177.</p></noscript>
+    <p class="fine">Información orientativa. No constituye asesoría legal ni garantiza resultados.</p>
+  </form>
+</section>
+
+<section class="areas container" aria-labelledby="h-areas">
+  <h2 id="h-areas">Áreas de práctica</h2>
+  <ul class="rows">
+    <li><h3>Derecho de familia</h3><p>Divorcios, pensiones y custodia.</p></li>
+    <li><h3>Derecho laboral</h3><p>Despidos, prestaciones y contratos de trabajo.</p></li>
+    <li><h3>Civil y contratos</h3><p>Contratos, deudas y reclamaciones.</p></li>
+    <li><h3>Derecho inmobiliario</h3><p>Compraventas, alquileres y desalojos.</p></li>
+  </ul>
+</section>
+
+<section class="method" aria-labelledby="h-met">
+  <div class="container method-in">
+    <img class="method-img" src="/img/biblioteca-800.webp" data-orig="abogado.jpg" srcset="/img/biblioteca-480.webp 480w, /img/biblioteca-800.webp 800w, /img/biblioteca-1200.webp 1200w" sizes="(min-width: 60rem) 520px, 100vw" width="800" height="1000" alt="Estantería de una biblioteca jurídica con tomos encuadernados" loading="lazy" decoding="async">
+    <div class="method-text">
+      <h2 id="h-met">Cómo llevamos tu caso</h2>
+      <p>Primero escuchamos. Te decimos con franqueza si podemos ayudarte y qué pasos vendrían.</p>
+      <p>Estudiamos tus documentos y te explicamos opciones, riesgos y costes por escrito.</p>
+      <p>Te mantenemos al tanto de cada avance con palabras claras, sin jerga.</p>
+    </div>
+  </div>
+</section>
+
+<section class="faq container" aria-labelledby="h-faq">
+  <h2 id="h-faq">Preguntas frecuentes</h2>
+  <div class="qa">
+    <details><summary>¿La primera consulta compromete a algo?</summary><p>No. Escuchamos tu caso y te decimos si podemos llevarlo.</p></details>
+    <details><summary>¿Puedo contar mi caso por teléfono?</summary><p>Sí. Llama en horario de atención o usa el formulario.</p></details>
+    <details><summary>¿Garantizan un resultado?</summary><p>No. Nadie puede garantizar el resultado de un caso.</p></details>
+  </div>
+</section>
+
+<section class="where container" aria-labelledby="h-donde">
+  <h2 id="h-donde">Dónde estamos</h2>
+  <div class="where-grid">
+    <address><p class="big">Calle de la Demostración 48<br>Santiago de los Caballeros, Santiago</p></address>
+    <p class="big"><a class="tel" href="tel:+18095550177">+1 809 555 0177</a></p>
+    <table class="hours"><caption class="visually-hidden">Horario de atención</caption>
+      <tbody><tr><th scope="row">Lunes a viernes</th><td class="num">9:00 a 18:00</td></tr>
+      <tr><th scope="row">Sábado y domingo</th><td>Cerrado</td></tr></tbody>
+    </table>
+  </div>
+</section>
+</main>
+<footer class="foot">
+  <div class="container foot-in">
+    <div>
+      <p><strong>Estudio Jurídico Meridiano</strong></p>
+      <address>Calle de la Demostración 48, Santiago de los Caballeros, Santiago<br><a href="tel:+18095550177">+1 809 555 0177</a></address>
+    </div>
+    <div>
+      <p>Despacho ficticio de demostración: los datos no son reales y nada llega a un despacho real.</p>
+      <p>Foto: Dominic, <a href="https://creativecommons.org/publicdomain/zero/1.0/" rel="noopener noreferrer">CC0</a>, <a href="https://commons.wikimedia.org/wiki/File:Indiana_Supreme_Court_Law_Library_rare_books_shelf.jpg" rel="noopener noreferrer">Wikimedia Commons</a>, recolorida.</p>
+      <p><a href="/privacidad">Aviso de privacidad</a></p>
+    </div>
+  </div>
+</footer>
+<script src="/app.js" defer></script>
+</body>
+</html>

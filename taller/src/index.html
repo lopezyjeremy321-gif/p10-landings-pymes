@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Taller Los Hermanos Peña | Presupuesto en San Cristóbal</title>
+<meta name="description" content="Taller mecánico ficticio de demostración en San Cristóbal. Llama o manda la matrícula y te damos presupuesto antes de tocar el coche.">
+<link rel="canonical" href="{{SITE_URL}}/">
+<meta name="theme-color" content="#111315">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_DO">
+<meta property="og:title" content="Taller Mecánico Los Hermanos Peña | Presupuesto">
+<meta property="og:description" content="Demostración: taller mecánico ficticio en San Cristóbal. Pide presupuesto con la matrícula.">
+<meta property="og:url" content="{{SITE_URL}}/">
+<meta property="og:image" content="{{SITE_URL}}/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/barlowcond-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/barlow-400.woff2" as="font" type="font/woff2" crossorigin>
+<!--CSS-->
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":["AutoRepair","LocalBusiness"],"@id":"{{SITE_URL}}/#taller","name":"Taller Mecánico Los Hermanos Peña","url":"{{SITE_URL}}/","description":"Taller mecánico ficticio de demostración en San Cristóbal: frenos, aceite y filtros, diagnóstico electrónico, neumáticos y alineación, y suspensión.","telephone":"+1 809 555 0163","image":"{{SITE_URL}}/og.jpg","address":{"@type":"PostalAddress","streetAddress":"Calle de la Demostración 7","addressLocality":"San Cristóbal","addressRegion":"San Cristóbal","addressCountry":"DO"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"07:30","closes":"17:30"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"08:00","closes":"13:00"}],"makesOffer":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Frenos"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Aceite y filtros"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Diagnóstico electrónico"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Neumáticos y alineación"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Suspensión"}}]},
+{"@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"¿Cómo pido un presupuesto?","acceptedAnswer":{"@type":"Answer","text":"Llama o rellena la ficha y te damos el presupuesto antes de tocar el coche."}},
+{"@type":"Question","name":"¿Cobran por revisar el coche?","acceptedAnswer":{"@type":"Answer","text":"Te decimos el coste antes de empezar y no hacemos nada sin tu aprobación."}},
+{"@type":"Question","name":"¿Puedo ir sin cita?","acceptedAnswer":{"@type":"Answer","text":"Sí, en horario de taller. Si llamas antes, te decimos cuándo hay hueco."}}]}
+]}
+</script>
+</head>
+<body>
+<a class="skip" href="#presupuesto">Ir a pedir presupuesto</a>
+<header class="hero">
+  <div class="scene" aria-hidden="true">
+    <img class="layer l-sky" src="/img/sky.svg" alt="" width="1600" height="900" fetchpriority="high">
+    <img class="layer l-far" src="/img/far.svg" alt="" width="1600" height="900">
+    <img class="layer l-mid" src="/img/mid.svg" alt="" width="1600" height="900">
+    <img class="layer l-subject" src="/img/subject.svg" alt="" width="1600" height="900">
+    <img class="layer l-fog" src="/img/fog.svg" alt="" width="1600" height="900">
+    <img class="layer l-front" src="/img/front.svg" alt="" width="1600" height="900">
+  </div>
+  <div class="hero-in container">
+    <div class="topbar">
+      <address>Calle de la Demostración 7, San Cristóbal<br>Lun a vie 7:30 a 17:30, sáb 8:00 a 13:00. Presupuesto antes de empezar.</address>
+      <a class="phone" href="tel:+18095550163" aria-label="Llamar al +1 809 555 0163">+1 809 555 0163</a>
+    </div>
+    <h1 id="h1">Tu coche, listo para rodar</h1>
+    <p class="lead">Manda la matrícula y te damos presupuesto antes de tocar nada.</p>
+    <div class="f-actions">
+      <a class="btn btn-xl" href="tel:+18095550163">Llamar al taller</a>
+      <a class="btn btn-ghost" href="#presupuesto">Pedir presupuesto</a>
+      <!--IF:WA--><a class="btn btn-ghost" href="{{WA_URL}}" rel="noopener noreferrer" target="_blank">Escribir por WhatsApp</a><!--/IF-->
+    </div>
+  </div>
+</header>
+<main id="main">
+<section class="dark ficha" id="presupuesto" aria-labelledby="h-pres">
+  <div class="container ficha-in">
+    <form class="quote" data-endpoint="/api/contacto" data-sitekey="{{TS_SITEKEY}}" action="/api/contacto" method="post" novalidate>
+      <h2 id="h-pres">Pide tu presupuesto con la matrícula</h2>
+      <div class="grid2">
+        <div class="f"><label for="nombre">Nombre</label><input id="nombre" name="nombre" type="text" autocomplete="name" required minlength="2" maxlength="80"><small class="err" id="e-nombre" hidden></small></div>
+        <div class="f"><label for="telefono">Teléfono</label><input id="telefono" name="telefono" type="tel" inputmode="tel" autocomplete="tel" required maxlength="20"><small class="err" id="e-telefono" hidden></small></div>
+        <div class="f"><label for="matricula">Matrícula</label><input id="matricula" name="matricula" type="text" autocomplete="off" autocapitalize="characters" required minlength="4" maxlength="10"><small class="err" id="e-matricula" hidden></small></div>
+        <div class="f"><label for="servicio">Servicio</label><select id="servicio" name="servicio" required><option value="revision">Revisión general</option><option value="frenos">Frenos</option><option value="aceite">Aceite y filtros</option><option value="diagnostico">Diagnóstico electrónico</option><option value="otro">Otro</option></select></div>
+      </div>
+      <div class="trap" aria-hidden="true"><label>No rellenar<input type="text" name="sitio_web" tabindex="-1" autocomplete="off"></label></div>
+      <div class="f"><label class="check"><input type="checkbox" name="consentimiento" required><span>Acepto que el taller use mis datos para preparar el presupuesto. <a href="/privacidad">Aviso de privacidad</a></span></label><small class="err" id="e-consentimiento" hidden></small></div>
+      <div class="ts" data-ts></div>
+      <div class="f-actions">
+        <button class="btn" type="submit">Pedir presupuesto</button>
+        <!--IFNOT:WA--><a class="btn btn-ghost" href="tel:+18095550163">Llamar al taller</a><!--/IFNOT-->
+        <!--IF:CAL--><a class="btn btn-ghost" href="{{CAL_URL}}" rel="noopener noreferrer" target="_blank">Reservar hora en el calendario</a><!--/IF-->
+      </div>
+      <p class="status" role="status" aria-live="polite" data-status></p>
+      <noscript><p class="status">Sin JavaScript el formulario no se envía. Llama al +1 809 555 0163.</p></noscript>
+    </form>
+    <img class="work" src="/img/trabajo-800.webp" data-orig="taller.jpg" srcset="/img/trabajo-480.webp 480w, /img/trabajo-800.webp 800w, /img/trabajo-1000.webp 1000w" sizes="(min-width: 60rem) 480px, 100vw" width="800" height="1000" alt="Mecánico con guantes colocando un gato de transmisión bajo un coche elevado" loading="lazy" decoding="async">
+  </div>
+</section>
+
+<section class="services container" aria-labelledby="h-serv">
+  <h2 id="h-serv">Lo que hacemos</h2>
+  <ul class="rows">
+    <li><h3>Frenos</h3><p>Pastillas, discos y líquido.</p></li>
+    <li><h3>Aceite y filtros</h3><p>El aceite que pide tu motor.</p></li>
+    <li><h3>Diagnóstico electrónico</h3><p>Leemos el aviso del tablero.</p></li>
+    <li><h3>Neumáticos y alineación</h3><p>Cambio, equilibrado y dirección recta.</p></li>
+    <li><h3>Suspensión</h3><p>Amortiguadores, muelles y rótulas.</p></li>
+  </ul>
+</section>
+
+<section class="faq container" aria-labelledby="h-faq">
+  <h2 id="h-faq">Preguntas frecuentes</h2>
+  <div class="qa">
+    <details><summary>¿Cómo pido un presupuesto?</summary><p>Llama o rellena la ficha y te damos el presupuesto antes de tocar el coche.</p></details>
+    <details><summary>¿Cobran por revisar el coche?</summary><p>Te decimos el coste antes de empezar y no hacemos nada sin tu aprobación.</p></details>
+    <details><summary>¿Puedo ir sin cita?</summary><p>Sí, en horario de taller. Si llamas antes, te decimos cuándo hay hueco.</p></details>
+  </div>
+</section>
+
+<section class="hot where" aria-labelledby="h-donde">
+  <div class="container where-in">
+    <h2 id="h-donde">Dónde estamos</h2>
+    <address>
+      <p class="big">Calle de la Demostración 7<br>San Cristóbal, San Cristóbal</p>
+      <p><a class="tel" href="tel:+18095550163">+1 809 555 0163</a></p>
+    </address>
+    <table class="hours"><caption class="visually-hidden">Horario de atención</caption>
+      <tbody><tr><th scope="row">Lunes a viernes</th><td class="num">7:30 a 17:30</td></tr>
+      <tr><th scope="row">Sábado</th><td class="num">8:00 a 13:00</td></tr>
+    </table>
+  </div>
+</section>
+</main>
+<footer class="dark foot">
+  <div class="container foot-in">
+    <div>
+      <p><strong>Taller Mecánico Los Hermanos Peña</strong></p>
+      <address>Calle de la Demostración 7, San Cristóbal, San Cristóbal<br><a href="tel:+18095550163">+1 809 555 0163</a></address>
+    </div>
+    <div>
+      <p>Taller ficticio de demostración: los datos no son reales y nada llega a un taller real. Capas del encabezado: ilustración propia.</p>
+      <p>Foto: Shixart1985, <a href="https://creativecommons.org/licenses/by/2.0" rel="noopener noreferrer">CC BY 2.0</a>, <a href="https://commons.wikimedia.org/wiki/File:Car_mechanic_worker_repairing_suspension_of_lifted_automobile_at_auto_repair_garage_shop.jpg" rel="noopener noreferrer">Wikimedia Commons</a>, recolorida.</p>
+      <p><a href="/privacidad">Aviso de privacidad</a></p>
+    </div>
+  </div>
+</footer>
+<script src="/app.js" defer></script>
+</body>
+</html>

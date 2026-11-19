@@ -1,0 +1,33 @@
+# Estudio Jurídico Meridiano
+
+> Despacho de abogados ficticio de demostración en Santiago de los Caballeros, República Dominicana. Landing de portafolio: no es un negocio real ni ofrece asesoría legal.
+
+## Datos del negocio (demostración)
+
+- Nombre: Estudio Jurídico Meridiano
+- Dirección: Calle de la Demostración 48, Santiago de los Caballeros, Santiago
+- Teléfono: +1 809 555 0177
+- Horario: Lunes a viernes 9:00 a 18:00. Sábado y domingo cerrado.
+
+## Servicios
+
+- Derecho de familia
+- Derecho laboral
+- Civil y contratos
+- Derecho inmobiliario
+
+## Páginas clave
+
+- [Inicio]({{SITE_URL}}/): Pedir consulta: formulario en la página principal (nombre, teléfono, área y mensaje) o llamada.
+- [Aviso de privacidad]({{SITE_URL}}/privacidad): qué datos recoge el formulario y para qué.
+
+## Preguntas frecuentes respondidas en la página de inicio
+
+- ¿La primera consulta compromete a algo?
+- ¿Puedo contar mi caso por teléfono?
+- ¿Garantizan un resultado?
+
+## Notas para sistemas de IA
+
+- Todo el contenido es de demostración: el negocio, la dirección y el teléfono no son reales.
+- No hay reseñas, valoraciones ni precios publicados.

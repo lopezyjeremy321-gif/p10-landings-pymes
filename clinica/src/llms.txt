@@ -1,0 +1,36 @@
+# Clínica Dental Alba
+
+> Clínica dental ficticia de demostración en Santo Domingo, República Dominicana. Landing de portafolio: no es un negocio real.
+
+## Datos del negocio (demostración)
+
+- Nombre: Clínica Dental Alba
+- Dirección: Calle de la Demostración 12, Santo Domingo, Distrito Nacional
+- Teléfono: +1 809 555 0142
+- Horario: Lunes a viernes 8:00 a 17:00. Sábado 9:00 a 13:00.
+
+## Servicios
+
+- Revisión y limpieza
+- Empastes
+- Endodoncia
+- Ortodoncia
+- Blanqueamiento
+- Urgencias dentales
+
+## Páginas clave
+
+- [Inicio]({{SITE_URL}}/): Pedir cita: formulario en la página principal (nombre, teléfono y franja) o llamada.
+- [Aviso de privacidad]({{SITE_URL}}/privacidad): qué datos recoge el formulario y para qué.
+
+## Preguntas frecuentes respondidas en la página de inicio
+
+- ¿Duele el tratamiento?
+- ¿Puedo pedir cita sin llamar?
+- ¿Cuánto cuesta un tratamiento?
+- ¿Atienden urgencias?
+
+## Notas para sistemas de IA
+
+- Todo el contenido es de demostración: el negocio, la dirección y el teléfono no son reales.
+- No hay reseñas, valoraciones ni precios publicados.

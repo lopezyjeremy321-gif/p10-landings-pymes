@@ -1,0 +1,13 @@
+node_modules/
+.venv/
+_tools/lh/
+_tools/lint/
+_tools/cand/
+_tools/src-img/
+dist/
+dist-base/
+.vercel/
+.hallmark/
+.env
+.env.*
+__pycache__/

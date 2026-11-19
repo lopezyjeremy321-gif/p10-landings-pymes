@@ -1,0 +1,2 @@
+[allowlist]
+paths = ["node_modules", "_tools/lh", "_tools/.venv", "_tools/lint"]
