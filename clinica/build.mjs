@@ -54,7 +54,7 @@ if (BASE) writeFileSync(join(out, 'styles.css'), cssSrc.replace(/font-display:\s
 for (const d of ['img', 'fonts']) if (existsSync(join(root, 'src', d))) cpSync(join(root, 'src', d), join(out, d), { recursive: true });
 if (existsSync(join(root, 'src/app.js'))) cpSync(join(root, 'src/app.js'), join(out, 'app.js'));
 if (BASE && existsSync(join(root, 'src/orig'))) cpSync(join(root, 'src/orig'), join(out, 'img'), { recursive: true });
-for (const f of ['robots.txt', 'sitemap.xml', 'llms.txt', 'favicon.svg', 'og.jpg', '404.html', 'google2cf860c57e9ffff8.html', '82a7a7e989141bcb33c8e323d47e9f6c.txt'].filter((x) => existsSync(join(root, 'src', x)))) {
+for (const f of ['robots.txt', 'sitemap.xml', 'llms.txt', 'favicon.svg', 'og.jpg', '404.html', 'google894f9d2bb0749bda.html', '82a7a7e989141bcb33c8e323d47e9f6c.txt'].filter((x) => existsSync(join(root, 'src', x)))) {
   if (['.txt', '.xml', '.svg', '.html'].includes(extname(f))) {
     const t = readFileSync(join(root, 'src', f), 'utf8').replaceAll('{{SITE_URL}}', SITE_URL);
     if (f !== '404.html') writeFileSync(join(out, f), t);
