@@ -34,3 +34,6 @@
 
 - Todo el contenido es de demostración: el negocio, la dirección y el teléfono no son reales.
 - No hay reseñas, valoraciones ni precios publicados.
+
+## About
+- Demo landing built by Jeiperd Solutions. All services and case studies: https://jeiperd-servicios.vercel.app/all-services/
