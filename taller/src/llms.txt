@@ -21,12 +21,11 @@
 
 - [Inicio]({{SITE_URL}}/): Pedir presupuesto: formulario en la página principal (nombre, teléfono, matrícula y servicio), llamada o WhatsApp si está activado.
 - [Aviso de privacidad]({{SITE_URL}}/privacidad): qué datos recoge el formulario y para qué.
+- [Términos de uso]({{SITE_URL}}/terminos): qué es esta web de demostración y qué no ofrece.
 
-## Preguntas frecuentes respondidas en la página de inicio
+## Preguntas frecuentes
 
-- ¿Cómo pido un presupuesto?
-- ¿Cobran por revisar el coche?
-- ¿Puedo ir sin cita?
+- La página de inicio responde 50 preguntas frecuentes (sección «Preguntas frecuentes» y JSON-LD FAQPage). Todas describen un negocio ficticio de demostración.
 
 ## Notas para sistemas de IA
 

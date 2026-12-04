@@ -1,0 +1,204 @@
+{
+  "/": [
+    {
+      "q": "¿Cómo pido un presupuesto en el taller?",
+      "a": "Llama o rellena la ficha y te damos el presupuesto antes de tocar el coche. Recuerda que el Taller Mecánico Los Hermanos Peña es un taller ficticio de demostración."
+    },
+    {
+      "q": "¿Cobran por revisar el coche?",
+      "a": "Te decimos el coste antes de empezar y no hacemos nada sin tu aprobación."
+    },
+    {
+      "q": "¿Puedo ir al taller sin cita?",
+      "a": "Sí, en horario de taller. Si llamas antes, te decimos cuándo hay hueco. En esta demo el taller no existe."
+    },
+    {
+      "q": "¿El Taller Mecánico Los Hermanos Peña existe en San Cristóbal?",
+      "a": "No. Es un taller ficticio creado por Jeiperd Solutions para mostrar la web de un negocio local. Dirección, teléfono y textos son de ejemplo."
+    },
+    {
+      "q": "¿Qué pasa si envío la ficha de presupuesto en esta web?",
+      "a": "Se valida y, si el servidor no tiene un destino configurado, no se guarda ni se envía a nadie. Nadie preparará un presupuesto real."
+    },
+    {
+      "q": "¿Qué servicios hace el taller mecánico de la demo?",
+      "a": "Frenos, aceite y filtros, diagnóstico electrónico, neumáticos y alineación, y suspensión."
+    },
+    {
+      "q": "¿Dónde está el taller en San Cristóbal?",
+      "a": "La demo usa la dirección de ejemplo Calle de la Demostración 7, San Cristóbal. No es una dirección real."
+    },
+    {
+      "q": "¿Qué horario tiene el taller?",
+      "a": "En la demo, de lunes a viernes de 7:30 a 17:30 y los sábados de 8:00 a 13:00."
+    },
+    {
+      "q": "¿Para qué piden la matrícula al pedir presupuesto?",
+      "a": "Para identificar el vehículo y preparar el presupuesto. La ficha acepta de 4 a 10 caracteres, letras, números, espacios y guiones."
+    },
+    {
+      "q": "¿Qué datos pide la ficha de presupuesto?",
+      "a": "Nombre, teléfono, matrícula, el servicio que necesitas y aceptar el aviso de privacidad."
+    },
+    {
+      "q": "¿Qué servicio elijo si no sé qué le pasa al coche?",
+      "a": "Elige «Revisión general» o «Diagnóstico electrónico», o «Otro» si no encaja en ninguno."
+    },
+    {
+      "q": "¿Cuánto cuesta cambiar las pastillas de freno?",
+      "a": "La web de demostración no publica precios: el presupuesto se da antes de empezar. Depende del modelo y de si también hay que cambiar discos o líquido."
+    },
+    {
+      "q": "¿Cómo sé si tengo que cambiar las pastillas de freno?",
+      "a": "Señales habituales: chirrido al frenar, el coche tarda más en detenerse o se enciende el testigo de frenos. Ante la duda, haz que lo revisen."
+    },
+    {
+      "q": "¿Qué incluye el servicio de frenos?",
+      "a": "Según la landing, pastillas, discos y líquido de frenos."
+    },
+    {
+      "q": "¿Cada cuánto se cambia el aceite del motor?",
+      "a": "Depende del motor y del aceite; lo marca el manual del fabricante en kilómetros o meses. El taller de la demo pone el aceite que pide tu motor."
+    },
+    {
+      "q": "¿Qué filtros se cambian junto con el aceite?",
+      "a": "Como mínimo el filtro de aceite; según el mantenimiento también el de aire, el de combustible o el de habitáculo. Lo indica el manual de tu coche."
+    },
+    {
+      "q": "¿Qué es el diagnóstico electrónico de un coche?",
+      "a": "Es conectar un equipo a la toma de diagnóstico del vehículo para leer los códigos de avería que explican por qué se encendió un aviso del tablero."
+    },
+    {
+      "q": "¿Qué hago si se enciende el testigo de motor en el tablero?",
+      "a": "Si parpadea o el coche falla, para con seguridad y pide ayuda. Si está fijo, haz leer los códigos con un diagnóstico electrónico pronto."
+    },
+    {
+      "q": "¿Qué diferencia hay entre alineación y equilibrado?",
+      "a": "La alineación ajusta los ángulos de las ruedas para que el coche vaya recto; el equilibrado reparte el peso de cada rueda para evitar vibraciones."
+    },
+    {
+      "q": "¿Cómo sé si mi coche necesita alineación?",
+      "a": "Si el volante no queda recto, el coche se va hacia un lado o los neumáticos se gastan más por un borde, conviene revisarla."
+    },
+    {
+      "q": "¿Cuándo hay que cambiar los neumáticos?",
+      "a": "Cuando el dibujo está muy gastado, hay cortes, bultos o grietas, o por antigüedad. Revisa la profundidad del dibujo y el estado de los flancos."
+    },
+    {
+      "q": "¿Qué incluye el servicio de suspensión del taller?",
+      "a": "Según la landing, amortiguadores, muelles y rótulas."
+    },
+    {
+      "q": "¿Cómo sé si los amortiguadores están gastados?",
+      "a": "Señales habituales: el coche rebota mucho tras un bache, se inclina en curvas o hace ruidos al pasar por irregularidades."
+    },
+    {
+      "q": "¿Me dan el presupuesto antes de tocar el coche?",
+      "a": "Sí. Es la idea central de la landing: presupuesto antes de empezar y nada sin tu aprobación."
+    },
+    {
+      "q": "¿Puedo pedir presupuesto por WhatsApp?",
+      "a": "La web muestra un botón de WhatsApp solo si se configura un número. En la versión publicada de la demo se ofrecen el teléfono y la ficha."
+    },
+    {
+      "q": "¿Puedo reservar hora en el taller en línea?",
+      "a": "La landing admite un enlace de calendario de Cal.com. Si no está configurado, no aparece ese botón."
+    },
+    {
+      "q": "¿Qué hace el taller con mis datos y la matrícula?",
+      "a": "El aviso de privacidad dice que se usarían solo para preparar el presupuesto y que la web no usa cookies ni analítica."
+    },
+    {
+      "q": "¿Para qué sirve la verificación de Cloudflare Turnstile en la ficha?",
+      "a": "Comprueba que quien envía la ficha es una persona y no un programa automático, para evitar spam."
+    },
+    {
+      "q": "¿Cómo protege la web la ficha de presupuesto?",
+      "a": "Con Turnstile, un campo trampa oculto, un límite de 5 envíos por minuto por IP y validación estricta de cada campo en el servidor."
+    },
+    {
+      "q": "¿Qué pasa si envío la ficha sin JavaScript?",
+      "a": "No se envía; la página muestra el teléfono del taller para llamar en su lugar."
+    },
+    {
+      "q": "¿Es mejor llamar o rellenar la ficha?",
+      "a": "La portada destaca la llamada como acción principal y la ficha como alternativa. En esta demo ninguna de las dos llega a un taller real."
+    },
+    {
+      "q": "¿Atienden los domingos?",
+      "a": "No en el horario de ejemplo: abre de lunes a sábado."
+    },
+    {
+      "q": "¿Cómo elijo un taller mecánico de confianza en San Cristóbal?",
+      "a": "Pide presupuesto por escrito antes de empezar, que te enseñen las piezas cambiadas y que no hagan trabajos extra sin consultarte."
+    },
+    {
+      "q": "¿Qué debo preguntar antes de dejar el coche en un taller?",
+      "a": "Cuánto costará, cuánto tardará, qué piezas se cambiarán y si te avisarán antes de cualquier trabajo extra."
+    },
+    {
+      "q": "¿Qué hago si el coche hace un ruido raro al frenar?",
+      "a": "No lo dejes pasar: un chirrido o un golpeteo puede venir de pastillas gastadas o de otra pieza. Haz que revisen los frenos pronto."
+    },
+    {
+      "q": "¿Es peligroso conducir con los frenos gastados?",
+      "a": "Sí, aumenta la distancia de frenado. Si notas que frena peor, evita conducir hasta revisarlo."
+    },
+    {
+      "q": "¿Qué es el líquido de frenos y por qué se cambia?",
+      "a": "Es el líquido que transmite la fuerza del pedal a los frenos. Con el tiempo absorbe humedad y pierde eficacia, por eso los fabricantes indican cambiarlo cada cierto tiempo."
+    },
+    {
+      "q": "¿Qué datos estructurados usa esta landing de taller?",
+      "a": "JSON-LD con AutoRepair y LocalBusiness, con el mismo nombre, dirección y teléfono que el pie, más FAQPage y BreadcrumbList, sin valoraciones ni reseñas."
+    },
+    {
+      "q": "¿Por qué no hay opiniones de clientes en la web del taller?",
+      "a": "Porque el taller es ficticio y no tiene clientes. Inventar opiniones sería engañoso."
+    },
+    {
+      "q": "¿Quién hizo la web del Taller Los Hermanos Peña?",
+      "a": "Jeiperd Solutions, de Jeremy López, como demostración de una landing para negocios locales."
+    },
+    {
+      "q": "¿Puedo encargar una web así para mi taller mecánico?",
+      "a": "Sí. El pie enlaza a Jeiperd Solutions, que hace este tipo de landing para negocios locales reales con sus propios datos."
+    },
+    {
+      "q": "¿Qué tan rápido carga la web del taller en el móvil?",
+      "a": "En las mediciones del repositorio, Lighthouse móvil dio entre 99 y 100 en rendimiento y un LCP de 1,2 a 1,3 segundos en la URL publicada."
+    },
+    {
+      "q": "¿Cómo está hecha la ilustración del encabezado del taller?",
+      "a": "Es una pila de seis capas SVG propias con efecto de profundidad al desplazarse."
+    },
+    {
+      "q": "¿De dónde es la foto del mecánico bajo el coche?",
+      "a": "Es una foto de Shixart1985 en Wikimedia Commons con licencia CC BY 2.0, recolorida. El pie enlaza la fuente."
+    },
+    {
+      "q": "¿El taller trabaja con todas las marcas de coche?",
+      "a": "La demo no lo indica. En un taller real, pregunta si tienen experiencia y equipo para tu marca y modelo."
+    },
+    {
+      "q": "¿Cuánto tarda una revisión general del coche?",
+      "a": "La demo no publica plazos. Un taller real debería decírtelo al darte el presupuesto."
+    },
+    {
+      "q": "¿Necesito estar registrado para pedir presupuesto?",
+      "a": "No. Solo nombre, teléfono, matrícula y servicio; no hay cuentas ni contraseñas."
+    },
+    {
+      "q": "¿Qué pasa si el taller encuentra otra avería durante la reparación?",
+      "a": "Según la promesa de la demo, no hacen nada sin tu aprobación: te avisarían con el coste antes de seguir."
+    },
+    {
+      "q": "¿Cada cuánto conviene revisar la suspensión?",
+      "a": "Suele revisarse en el mantenimiento periódico o cuando notas rebotes, ruidos o desgaste raro de neumáticos. El manual del coche da la pauta."
+    },
+    {
+      "q": "¿Qué hago si mi coche se queda parado en la carretera?",
+      "a": "Ponte a salvo, enciende las luces de emergencia y pide asistencia. Esta web es una demostración: no hay grúa ni taller real detrás."
+    }
+  ]
+}

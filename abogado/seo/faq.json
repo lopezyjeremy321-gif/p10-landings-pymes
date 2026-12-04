@@ -1,0 +1,204 @@
+{
+  "/": [
+    {
+      "q": "¿La primera consulta compromete a algo?",
+      "a": "No. Escuchamos tu caso y te decimos si podemos llevarlo. Recuerda que Estudio Jurídico Meridiano es un despacho ficticio de demostración."
+    },
+    {
+      "q": "¿Puedo contar mi caso por teléfono?",
+      "a": "Sí. Llama en horario de atención o usa el formulario. En esta demostración el número es de ejemplo y no contesta nadie."
+    },
+    {
+      "q": "¿Garantizan un resultado en mi caso?",
+      "a": "No. Nadie puede asegurar el resultado de un caso, y un abogado serio no lo promete."
+    },
+    {
+      "q": "¿Estudio Jurídico Meridiano es un despacho de abogados de verdad?",
+      "a": "No. Es un despacho ficticio creado por Jeiperd Solutions para mostrar cómo se hace la web de un negocio local. La dirección, el teléfono y los textos son de ejemplo."
+    },
+    {
+      "q": "¿Qué pasa si envío el formulario de consulta en esta web?",
+      "a": "Se valida y, si el servidor no tiene un destino configurado, no se guarda ni se envía a nadie. Ningún abogado real recibirá tu caso: busca un despacho real para tu situación."
+    },
+    {
+      "q": "¿Qué áreas del derecho atiende el despacho de la demo?",
+      "a": "Derecho de familia, derecho laboral, civil y contratos, y derecho inmobiliario. Son las áreas de ejemplo de esta landing de demostración."
+    },
+    {
+      "q": "¿Dónde está el despacho en Santiago de los Caballeros?",
+      "a": "La demo usa la dirección de ejemplo Calle de la Demostración 48, Santiago de los Caballeros. No es una dirección real."
+    },
+    {
+      "q": "¿Cuál es el horario de atención del despacho?",
+      "a": "En la demo, de lunes a viernes de 9:00 a 18:00, y sábado y domingo cerrado. Son horarios de ejemplo."
+    },
+    {
+      "q": "¿Qué datos pide el formulario para pedir una consulta?",
+      "a": "Nombre, teléfono, el área del caso y un mensaje breve con tu situación, además de aceptar el aviso de privacidad."
+    },
+    {
+      "q": "¿Cuánto cuesta una primera consulta con un abogado en Santiago?",
+      "a": "Esta web de demostración no publica precios. Con un despacho real, pregunta el coste de la consulta antes de ir y pide que te lo confirmen por escrito."
+    },
+    {
+      "q": "¿Qué documentos debo llevar a una consulta por despido?",
+      "a": "Por lo general ayudan el contrato o carta de trabajo, la carta de despido si la hay, recibos de pago y cualquier mensaje con la empresa. Un abogado real te dirá qué falta en tu caso."
+    },
+    {
+      "q": "¿Qué es el derecho de familia y qué casos cubre?",
+      "a": "Es la rama que trata las relaciones familiares: divorcios, pensiones alimentarias, guarda y custodia de los hijos o régimen de visitas, entre otros. Esto es información general, no asesoría legal."
+    },
+    {
+      "q": "¿Qué diferencia hay entre un divorcio de mutuo acuerdo y uno contencioso?",
+      "a": "En el de mutuo acuerdo los dos cónyuges están de acuerdo y suele ser más corto; en el contencioso uno lo pide por una causa y el otro puede oponerse. Consulta a un abogado real para tu caso concreto."
+    },
+    {
+      "q": "¿Necesito abogado para reclamar una pensión alimentaria?",
+      "a": "Puede tramitarse de distintas formas según el lugar, pero un abogado ayuda a preparar pruebas y cifras. Esta web es una demostración y no ofrece asesoría legal."
+    },
+    {
+      "q": "¿Qué hago si me despidieron sin aviso previo?",
+      "a": "Guarda toda la documentación y anota fechas y conversaciones, y busca orientación legal pronto porque las reclamaciones laborales suelen tener plazos. Esto no es asesoría legal."
+    },
+    {
+      "q": "¿Qué son las prestaciones laborales?",
+      "a": "Son los pagos que pueden corresponder a un trabajador al terminar la relación laboral, según la causa y la antigüedad. El cálculo depende de cada caso; un abogado laboral real puede revisarlo."
+    },
+    {
+      "q": "¿Un abogado puede revisar un contrato antes de que lo firme?",
+      "a": "Sí, es una de las tareas habituales en civil y contratos: leer las cláusulas, explicar riesgos y proponer cambios antes de firmar."
+    },
+    {
+      "q": "¿Qué puedo hacer si alguien me debe dinero y no paga?",
+      "a": "Reúne pruebas de la deuda, como contratos, recibos o mensajes. Un abogado puede valorar si conviene un requerimiento de pago o una reclamación. Información general, no asesoría legal."
+    },
+    {
+      "q": "¿Qué revisa un abogado en una compraventa de inmueble?",
+      "a": "Normalmente que el vendedor sea el titular, que el inmueble no tenga cargas, y que el contrato y los pagos queden bien documentados. Esta landing es una demostración."
+    },
+    {
+      "q": "¿Qué pasa si mi inquilino no paga el alquiler?",
+      "a": "Conviene documentar los impagos y revisar el contrato. Un desalojo sigue un procedimiento legal, así que lo prudente es asesorarse antes de actuar. Esto no es asesoría legal."
+    },
+    {
+      "q": "¿Me pueden desalojar sin una orden?",
+      "a": "En general, un desalojo debe seguir un procedimiento legal y no se hace por la fuerza sin autorización. Si te pasa, busca orientación legal real enseguida. Información general."
+    },
+    {
+      "q": "¿Cómo lleva un despacho un caso desde la primera llamada?",
+      "a": "En esta demo: primero escucha y te dice con franqueza si puede ayudarte, luego estudia tus documentos y te explica opciones, riesgos y costes por escrito, y te informa de cada avance."
+    },
+    {
+      "q": "¿Me explicarán los costes por escrito antes de empezar?",
+      "a": "Sí, el método que describe la demo incluye explicar opciones, riesgos y costes por escrito tras estudiar los documentos."
+    },
+    {
+      "q": "¿Puedo pedir la consulta por WhatsApp?",
+      "a": "La web muestra un botón de WhatsApp solo si se configura un número. En la versión publicada de la demo se ofrece el formulario y el botón de llamar."
+    },
+    {
+      "q": "¿Puedo reservar hora en un calendario en línea?",
+      "a": "La landing admite un enlace de calendario de Cal.com. Si no está configurado, aparece el botón «Llamar al despacho» en su lugar."
+    },
+    {
+      "q": "¿Qué área elijo en el formulario si mi caso no encaja en ninguna?",
+      "a": "Elige «Otra» y explica tu situación en el mensaje."
+    },
+    {
+      "q": "¿Cuánto tiempo tarda en llamarme el despacho?",
+      "a": "La demo no publica un plazo y, al ser ficticia, nadie llamará. Un despacho real debería decirte cuándo esperar respuesta."
+    },
+    {
+      "q": "¿Qué hace el despacho con mis datos personales?",
+      "a": "El aviso de privacidad de la demo dice que solo se usarían para responder a la solicitud y que la web no usa cookies ni analítica."
+    },
+    {
+      "q": "¿Por qué el formulario me pide aceptar el aviso de privacidad?",
+      "a": "Porque envías nombre, teléfono y detalles de tu caso. La casilla deja claro para qué se usarán esos datos antes de enviarlos."
+    },
+    {
+      "q": "¿Para qué sirve la verificación de Cloudflare Turnstile en el formulario?",
+      "a": "Comprueba que quien envía el formulario es una persona y no un programa automático, sin pedirte que resuelvas imágenes en la mayoría de casos."
+    },
+    {
+      "q": "¿Cómo protege la web el formulario contra spam?",
+      "a": "Combina Turnstile, un campo trampa oculto, un límite de 5 envíos por minuto por IP, comprobación de origen y validación estricta de cada campo en el servidor."
+    },
+    {
+      "q": "¿Qué pasa si escribo mi caso sin JavaScript activado?",
+      "a": "El formulario no se envía sin JavaScript; la página te muestra el teléfono para llamar en su lugar."
+    },
+    {
+      "q": "¿Cuántos caracteres puedo escribir al contar mi situación?",
+      "a": "Entre 10 y 800 caracteres en el campo «Tu situación»."
+    },
+    {
+      "q": "¿La información de esta web es asesoría legal?",
+      "a": "No. Es información orientativa de un despacho ficticio. Para tu caso necesitas hablar con un abogado real."
+    },
+    {
+      "q": "¿Cómo elijo un buen abogado en Santiago de los Caballeros?",
+      "a": "Pregunta si lleva casos como el tuyo, cuánto cobra y cómo te informará, pide los costes por escrito y desconfía de quien prometa ganar seguro."
+    },
+    {
+      "q": "¿Debo desconfiar de un abogado que promete ganar mi caso?",
+      "a": "Sí. El resultado depende de pruebas, de la otra parte y del tribunal, así que una promesa así no es seria."
+    },
+    {
+      "q": "¿Qué es la guarda y custodia de los hijos?",
+      "a": "Es la decisión sobre con quién viven los hijos tras una separación y cómo se organiza su cuidado. Cada caso se resuelve según el interés del menor. Información general, no asesoría legal."
+    },
+    {
+      "q": "¿Qué diferencia hay entre derecho civil y derecho laboral?",
+      "a": "El civil regula relaciones entre particulares, como contratos, deudas o propiedad; el laboral, la relación entre trabajador y empleador."
+    },
+    {
+      "q": "¿Vale la pena consultar a un abogado antes de firmar un alquiler?",
+      "a": "Si el contrato es largo o hay mucho dinero en juego, una revisión previa puede evitar cláusulas que luego te perjudiquen."
+    },
+    {
+      "q": "¿Qué datos estructurados usa esta landing de abogados?",
+      "a": "JSON-LD con LegalService y LocalBusiness, con el mismo nombre, dirección y teléfono que el pie, más FAQPage y BreadcrumbList. No incluye valoraciones ni reseñas."
+    },
+    {
+      "q": "¿Por qué la web de demostración no muestra reseñas ni casos ganados?",
+      "a": "Porque el despacho es ficticio y no hay reseñas ni casos que mostrar. Inventarlos sería engañoso."
+    },
+    {
+      "q": "¿Quién hizo la web de Estudio Jurídico Meridiano?",
+      "a": "Jeiperd Solutions, de Jeremy López, como demostración de una landing para negocios locales."
+    },
+    {
+      "q": "¿Puedo encargar una web así para mi despacho real?",
+      "a": "Sí. El pie enlaza a Jeiperd Solutions, que hace este tipo de landing para negocios locales reales con sus propios datos."
+    },
+    {
+      "q": "¿La web del despacho funciona bien en el móvil?",
+      "a": "Sí. Se diseñó para móvil primero y en las mediciones del repositorio Lighthouse móvil dio entre 99 y 100 en rendimiento y 100 en accesibilidad."
+    },
+    {
+      "q": "¿Qué fuentes tipográficas usa la landing del despacho?",
+      "a": "Libre Baskerville para los títulos y Public Sans para el texto, servidas desde el propio sitio."
+    },
+    {
+      "q": "¿De dónde sale la foto de la biblioteca jurídica?",
+      "a": "Es una foto de Wikimedia Commons con licencia CC0, recolorida para la paleta del sitio. El pie enlaza la fuente."
+    },
+    {
+      "q": "¿Qué pasa con mi caso si el despacho decide que no puede llevarlo?",
+      "a": "En la demo, el despacho te lo dice con franqueza en la primera conversación. Un despacho real debería orientarte sobre a quién acudir."
+    },
+    {
+      "q": "¿Me mantendrán informado de cómo va mi caso?",
+      "a": "El método de la demo promete avisarte de cada avance con palabras claras y sin jerga."
+    },
+    {
+      "q": "¿Atienden casos los fines de semana?",
+      "a": "En el horario de ejemplo, sábado y domingo el despacho está cerrado; el formulario se puede enviar cualquier día."
+    },
+    {
+      "q": "¿Qué tengo que hacer si mi problema legal es urgente?",
+      "a": "No uses esta web: es una demostración. Contacta enseguida a un abogado real o a las autoridades si hay un riesgo inmediato."
+    }
+  ]
+}

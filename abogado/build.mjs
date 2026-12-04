@@ -24,6 +24,13 @@ const block = (html, name, on) =>
 const minCss = (c) =>
   c.replace(/\/\*[\s\S]*?\*\//g, (m) => (m.startsWith('/*!') ? m : '')).replace(/\s+/g, ' ').replace(/\s*([{};:,>])\s*/g, '$1').replace(/;}/g, '}').trim();
 
+// Preguntas frecuentes (fuente única: seo/faq.json, clave "/"): se pintan en <!--FAQ--> como <details>
+// y en <!--FAQ-LD--> como FAQPage. Así lo visible y el JSON-LD no se desincronizan.
+const esc = (t) => t.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+const FAQ = existsSync(join(root, 'seo/faq.json')) ? JSON.parse(readFileSync(join(root, 'seo/faq.json'), 'utf8'))['/'] || [] : [];
+const faqHtml = FAQ.map((p) => `<details><summary>${esc(p.q)}</summary><p>${esc(p.a)}</p></details>`).join('\n    ');
+const faqLd = JSON.stringify({ '@type': 'FAQPage', mainEntity: FAQ.map((p) => ({ '@type': 'Question', name: p.q, acceptedAnswer: { '@type': 'Answer', text: p.a } })) }).replace(/</g, '\\u003c');
+
 const cssSrc = readFileSync(join(root, 'src/styles.css'), 'utf8');
 const cssMin = minCss(cssSrc.replace(/\/\* Hallmark[\s\S]*?\*\//g, ''));
 const cssHash = createHash('sha256').update(cssMin).digest('base64');
@@ -32,6 +39,7 @@ function page(file) {
   let h = readFileSync(join(root, 'src', file), 'utf8');
   h = block(h, 'CAL', !!CAL_URL);
   h = block(h, 'WA', !!WA_URL);
+  h = h.replace('<!--FAQ-->', () => faqHtml).replace('<!--FAQ-LD-->', () => faqLd);
   h = h.replaceAll('{{SITE_URL}}', SITE_URL).replaceAll('{{CAL_URL}}', CAL_URL).replaceAll('{{WA_URL}}', WA_URL).replaceAll('{{TS_SITEKEY}}', process.env.TURNSTILE_SITEKEY || '1x00000000000000000000AA');
   if (BASE) {
     h = h.replace(/<link rel="preload"[^>]*>\s*/g, '').replace('<!--CSS-->', '<link rel="stylesheet" href="/styles.css">').replace(/ defer/g, '');

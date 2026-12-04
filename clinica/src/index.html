@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Clínica Dental Alba | Pide tu cita dental en Santo Domingo</title>
-<meta name="description" content="Clínica dental ficticia de demostración en Santo Domingo. Pide tu cita con nombre y teléfono y te llamamos para confirmar la hora.">
+<title>Dentista en Santo Domingo | Clínica Dental Alba (demo)</title>
+<meta name="description" content="Demo ficticia: clínica dental en Santo Domingo con revisión, limpieza, empastes, ortodoncia y urgencias. Deja tu teléfono y te llamamos.">
 <link rel="canonical" href="{{SITE_URL}}/">
 <meta name="theme-color" content="#eef6f5">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_DO">
-<meta property="og:title" content="Clínica Dental Alba | Pide tu cita dental">
+<meta property="og:title" content="Dentista en Santo Domingo | Clínica Dental Alba (demo)">
 <meta property="og:description" content="Demostración: clínica dental ficticia en Santo Domingo. Pide cita con nombre y teléfono.">
 <meta property="og:url" content="{{SITE_URL}}/">
 <meta property="og:image" content="{{SITE_URL}}/og.jpg">
@@ -21,12 +21,9 @@
 <!--CSS-->
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
-{"@type":["MedicalClinic","LocalBusiness"],"@id":"{{SITE_URL}}/#clinica","name":"Clínica Dental Alba","url":"{{SITE_URL}}/","description":"Clínica dental ficticia de demostración en Santo Domingo. Revisión, limpieza, empastes, endodoncia, ortodoncia, blanqueamiento y urgencias.","telephone":"+1 809 555 0142","medicalSpecialty":"Dentistry","image":"{{SITE_URL}}/og.jpg","address":{"@type":"PostalAddress","streetAddress":"Calle de la Demostración 12","addressLocality":"Santo Domingo","addressRegion":"Distrito Nacional","addressCountry":"DO"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"08:00","closes":"17:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"09:00","closes":"13:00"}],"availableService":[{"@type":"MedicalProcedure","name":"Revisión y limpieza"},{"@type":"MedicalProcedure","name":"Empastes"},{"@type":"MedicalProcedure","name":"Endodoncia"},{"@type":"MedicalProcedure","name":"Ortodoncia"},{"@type":"MedicalProcedure","name":"Blanqueamiento"},{"@type":"MedicalProcedure","name":"Urgencias dentales"}]},
-{"@type":"FAQPage","mainEntity":[
-{"@type":"Question","name":"¿Duele el tratamiento?","acceptedAnswer":{"@type":"Answer","text":"Usamos anestesia local si hace falta y paramos si lo pides."}},
-{"@type":"Question","name":"¿Puedo pedir cita sin llamar?","acceptedAnswer":{"@type":"Answer","text":"Sí. Deja nombre, teléfono y franja y te llamamos para confirmar."}},
-{"@type":"Question","name":"¿Cuánto cuesta un tratamiento?","acceptedAnswer":{"@type":"Answer","text":"Depende. Tras la revisión te damos el presupuesto por escrito."}},
-{"@type":"Question","name":"¿Atienden urgencias?","acceptedAnswer":{"@type":"Answer","text":"Llama en horario de atención y te decimos cómo verte pronto."}}]}
+{"@type":["MedicalClinic","LocalBusiness"],"@id":"{{SITE_URL}}/#clinica","name":"Clínica Dental Alba","disambiguatingDescription":"Negocio ficticio de demostración creado por Jeiperd Solutions: no existe ni atiende clientes; dirección y teléfono son de ejemplo.","url":"{{SITE_URL}}/","description":"Clínica dental ficticia de demostración en Santo Domingo. Revisión, limpieza, empastes, endodoncia, ortodoncia, blanqueamiento y urgencias.","telephone":"+1 809 555 0142","medicalSpecialty":"Dentistry","image":"{{SITE_URL}}/og.jpg","address":{"@type":"PostalAddress","streetAddress":"Calle de la Demostración 12","addressLocality":"Santo Domingo","addressRegion":"Distrito Nacional","addressCountry":"DO"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"08:00","closes":"17:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"09:00","closes":"13:00"}],"availableService":[{"@type":"MedicalProcedure","name":"Revisión y limpieza"},{"@type":"MedicalProcedure","name":"Empastes"},{"@type":"MedicalProcedure","name":"Endodoncia"},{"@type":"MedicalProcedure","name":"Ortodoncia"},{"@type":"MedicalProcedure","name":"Blanqueamiento"},{"@type":"MedicalProcedure","name":"Urgencias dentales"}]},
+<!--FAQ-LD-->,
+{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Clínica Dental Alba (demo)","item":"{{SITE_URL}}/"}]}
 ]}
 </script>
 </head>
@@ -38,8 +35,8 @@
 </header>
 <main id="main">
 <section class="hero container" aria-labelledby="h1">
-  <h1 id="h1">Tu cita dental, sin nervios</h1>
-  <p class="lead">Elige una franja y te llamamos para confirmar la hora.</p>
+  <h1 id="h1">Clínica dental en Santo Domingo: pide tu cita</h1>
+  <p class="lead">Elige una franja y te llamamos para confirmar la hora. Clínica ficticia de demostración.</p>
   <form class="booking" id="cita" data-endpoint="/api/contacto" data-sitekey="{{TS_SITEKEY}}" action="/api/contacto" method="post" novalidate>
     <div class="f f-name"><label for="nombre">Nombre</label><input id="nombre" name="nombre" type="text" autocomplete="name" required minlength="2" maxlength="80"><small class="err" id="e-nombre" hidden></small></div>
     <div class="f f-tel"><label for="telefono">Teléfono</label><input id="telefono" name="telefono" type="tel" inputmode="tel" autocomplete="tel" required maxlength="20"><small class="err" id="e-telefono" hidden></small></div>
@@ -94,10 +91,7 @@
 <section class="faq container" aria-labelledby="h-faq">
   <h2 id="h-faq">Preguntas frecuentes</h2>
   <div class="qa">
-    <details><summary>¿Duele el tratamiento?</summary><p>Usamos anestesia local si hace falta y paramos si lo pides.</p></details>
-    <details><summary>¿Puedo pedir cita sin llamar?</summary><p>Sí. Deja nombre, teléfono y franja y te llamamos para confirmar.</p></details>
-    <details><summary>¿Cuánto cuesta un tratamiento?</summary><p>Depende. Tras la revisión te damos el presupuesto por escrito.</p></details>
-    <details><summary>¿Atienden urgencias?</summary><p>Llama en horario de atención y te decimos cómo verte pronto.</p></details>
+    <!--FAQ-->
   </div>
 </section>
 
@@ -108,7 +102,7 @@
     <p class="big"><a class="tel" href="tel:+18095550142">+1 809 555 0142</a></p>
     <table class="hours"><caption class="visually-hidden">Horario de atención</caption>
       <tbody><tr><th scope="row">Lunes a viernes</th><td class="num">8:00 a 17:00</td></tr>
-      <tr><th scope="row">Sábado</th><td class="num">9:00 a 13:00</td></tr>
+      <tr><th scope="row">Sábado</th><td class="num">9:00 a 13:00</td></tr></tbody>
     </table>
   </div>
 </section>
@@ -122,10 +116,11 @@
     <div>
       <p>Clínica ficticia de demostración: los datos no son reales y nada llega a una clínica real.</p>
       <p>Foto: Harrison Keely, <a href="https://creativecommons.org/licenses/by/4.0" rel="noopener noreferrer">CC BY 4.0</a>, <a href="https://commons.wikimedia.org/wiki/File:A_dental_chair_in_a_dentist_clinic_in_North_Carolina,_United_States.jpg" rel="noopener noreferrer">Wikimedia Commons</a>.</p>
-      <p><a href="/privacidad">Aviso de privacidad</a> · <a href="https://jeiperd-servicios.vercel.app/es/">Demo hecha por Jeiperd Solutions</a></p>
+      <p><a href="/privacidad">Aviso de privacidad</a> · <a href="/terminos">Términos de uso</a> · <a href="https://jeiperd-servicios.vercel.app/es/">Demo hecha por Jeiperd Solutions</a></p>
     </div>
   </div>
 </footer>
 <script src="/app.js" defer></script>
+<script defer src="/_vercel/insights/script.js"></script>
 </body>
 </html>

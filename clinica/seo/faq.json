@@ -1,0 +1,204 @@
+{
+  "/": [
+    {
+      "q": "¿Duele el tratamiento dental?",
+      "a": "Usamos anestesia local si hace falta y paramos si lo pides. Recuerda que Clínica Dental Alba es una clínica ficticia de demostración."
+    },
+    {
+      "q": "¿Puedo pedir cita en el dentista sin llamar?",
+      "a": "Sí. Deja nombre, teléfono y franja y te llamamos para confirmar. En esta demostración nadie llamará, porque la clínica no existe."
+    },
+    {
+      "q": "¿Cuánto cuesta un tratamiento dental en la clínica?",
+      "a": "Depende del caso: tras la revisión se da el presupuesto por escrito. La web de demostración no publica precios."
+    },
+    {
+      "q": "¿Atienden urgencias dentales?",
+      "a": "Llama en horario de atención y te decimos cómo verte pronto. Como es una demo, ante un dolor fuerte acude a un dentista o centro de urgencias real."
+    },
+    {
+      "q": "¿Clínica Dental Alba es una clínica de verdad en Santo Domingo?",
+      "a": "No. Es una clínica ficticia creada por Jeiperd Solutions para mostrar la web de un negocio local. Dirección, teléfono y textos son de ejemplo."
+    },
+    {
+      "q": "¿Qué pasa si pido una cita con el formulario de esta web?",
+      "a": "Se valida y, si el servidor no tiene un destino configurado, no se guarda ni se envía a nadie. No quedará ninguna cita reservada."
+    },
+    {
+      "q": "¿Qué tratamientos ofrece la clínica dental de la demo?",
+      "a": "Revisión y limpieza, empastes, endodoncia, ortodoncia, blanqueamiento y urgencias dentales."
+    },
+    {
+      "q": "¿Dónde está la Clínica Dental Alba?",
+      "a": "La demo usa la dirección de ejemplo Calle de la Demostración 12, Santo Domingo, Distrito Nacional. No es una dirección real."
+    },
+    {
+      "q": "¿Qué horario tiene la clínica dental?",
+      "a": "En la demo, de lunes a viernes de 8:00 a 17:00 y los sábados de 9:00 a 13:00."
+    },
+    {
+      "q": "¿Abren los sábados para citas dentales?",
+      "a": "Sí, en el horario de ejemplo los sábados abre de 9:00 a 13:00, y en el formulario puedes elegir la franja «Sábado»."
+    },
+    {
+      "q": "¿Qué franjas puedo elegir al pedir cita?",
+      "a": "Mañana, tarde o sábado. La clínica llama después para confirmar la hora exacta."
+    },
+    {
+      "q": "¿Qué datos pide el formulario de cita?",
+      "a": "Tu nombre, tu teléfono, la franja que prefieres y aceptar el aviso de privacidad. No pide datos de salud."
+    },
+    {
+      "q": "¿Cómo es la primera visita al dentista en esta clínica?",
+      "a": "Te reciben sin esperas largas, revisan tu boca con calma y te enseñan lo que ven, te explican qué hace falta y qué opciones tienes, y decides tú."
+    },
+    {
+      "q": "¿Empiezan un tratamiento sin mi permiso?",
+      "a": "No. Según la demo, recibes el presupuesto por escrito y no se empieza nada sin tu sí."
+    },
+    {
+      "q": "¿Cada cuánto tiempo conviene hacerse una revisión y limpieza dental?",
+      "a": "Muchos dentistas recomiendan una revisión periódica, a menudo una o dos veces al año, pero la frecuencia depende de tu boca. Pregúntalo en tu clínica."
+    },
+    {
+      "q": "¿Qué es una endodoncia y cuándo se necesita?",
+      "a": "Es el tratamiento del interior del diente, la pulpa, cuando está inflamada o infectada. Suele indicarse cuando duele por dentro o hay una infección. Lo decide el dentista tras explorar."
+    },
+    {
+      "q": "¿Qué diferencia hay entre un empaste y una endodoncia?",
+      "a": "El empaste repara una caries que no ha llegado al nervio; la endodoncia trata el interior del diente cuando el daño llega a la pulpa."
+    },
+    {
+      "q": "¿El blanqueamiento dental daña el esmalte?",
+      "a": "Hecho y supervisado por un dentista, el objetivo es aclarar sin dañar el esmalte, aunque puede dar sensibilidad pasajera. Consulta si es adecuado para ti."
+    },
+    {
+      "q": "¿Para qué sirve la ortodoncia en adultos?",
+      "a": "Para alinear los dientes y mejorar la mordida. Se puede hacer también en adultos; el dentista valora si eres buen candidato."
+    },
+    {
+      "q": "¿Qué hago si me rompo un diente de un golpe?",
+      "a": "Guarda el trozo si lo encuentras, enjuágate con agua y llama a un dentista cuanto antes. Si hay sangrado fuerte o golpe en la cabeza, acude a urgencias."
+    },
+    {
+      "q": "¿Qué hago si me duele una muela por la noche?",
+      "a": "Si el dolor es fuerte, hay fiebre o la cara se hincha, busca atención de urgencia. Esta web es una demostración y no sustituye la consulta con un profesional."
+    },
+    {
+      "q": "¿Es normal que me sangren las encías al cepillarme?",
+      "a": "Es frecuente, pero no conviene ignorarlo: puede indicar inflamación de las encías. Coméntalo en tu próxima revisión."
+    },
+    {
+      "q": "¿Qué pasa si tengo miedo al dentista?",
+      "a": "Díselo al equipo al pedir la cita. La demo describe una primera visita con calma, explicación de cada paso y la opción de parar si lo pides."
+    },
+    {
+      "q": "¿Me darán el presupuesto por escrito antes de empezar?",
+      "a": "Sí. Tras la revisión recibes el presupuesto por escrito y decides si sigues."
+    },
+    {
+      "q": "¿Puedo pedir cita por WhatsApp?",
+      "a": "La web muestra un botón de WhatsApp solo si se configura un número. En la versión publicada de la demo se ofrecen el formulario y el botón de llamar."
+    },
+    {
+      "q": "¿Puedo elegir la hora exacta en un calendario en línea?",
+      "a": "La landing admite un enlace de calendario de Cal.com. Si no está configurado, aparece el botón «Llamar a la clínica»."
+    },
+    {
+      "q": "¿Qué hace la clínica con mi nombre y teléfono?",
+      "a": "El aviso de privacidad dice que se usarían solo para responder a la solicitud y que la web no usa cookies ni analítica."
+    },
+    {
+      "q": "¿Para qué sirve la verificación de Cloudflare Turnstile al pedir cita?",
+      "a": "Comprueba que quien envía el formulario es una persona y no un programa automático, para evitar spam."
+    },
+    {
+      "q": "¿Cómo evita la web el envío masivo de formularios falsos?",
+      "a": "Usa Turnstile, un campo trampa oculto, un límite de 5 envíos por minuto por IP y validación estricta en el servidor."
+    },
+    {
+      "q": "¿La información de esta web sustituye una consulta dental?",
+      "a": "No. Es información general de una clínica ficticia y no sustituye la valoración de un profesional de la salud."
+    },
+    {
+      "q": "¿Cómo elijo una clínica dental en Santo Domingo?",
+      "a": "Comprueba que te expliquen el diagnóstico, que den presupuesto por escrito antes de empezar, su horario y cómo atienden urgencias."
+    },
+    {
+      "q": "¿Qué debo llevar a mi primera cita con el dentista?",
+      "a": "Tu documento de identidad, la lista de medicamentos que tomas y, si tienes, radiografías o informes anteriores."
+    },
+    {
+      "q": "¿Debo avisar al dentista si tomo medicamentos?",
+      "a": "Sí. Algunos medicamentos influyen en la anestesia o el sangrado, así que conviene decirlo siempre antes del tratamiento."
+    },
+    {
+      "q": "¿Una limpieza dental duele?",
+      "a": "Suele ser molesta más que dolorosa. Si tienes sensibilidad, avísalo y el dentista puede ir más despacio o usar anestesia."
+    },
+    {
+      "q": "¿Qué datos estructurados usa esta landing de clínica?",
+      "a": "JSON-LD con MedicalClinic y LocalBusiness, con el mismo nombre, dirección y teléfono que el pie, más FAQPage y BreadcrumbList, sin valoraciones ni reseñas."
+    },
+    {
+      "q": "¿Por qué no hay reseñas de pacientes en la web?",
+      "a": "Porque la clínica es ficticia y no tiene pacientes. Inventar reseñas sería engañoso."
+    },
+    {
+      "q": "¿Quién hizo la web de Clínica Dental Alba?",
+      "a": "Jeiperd Solutions, de Jeremy López, como demostración de una landing para negocios locales."
+    },
+    {
+      "q": "¿Puedo encargar una web así para mi clínica dental?",
+      "a": "Sí. El pie enlaza a Jeiperd Solutions, que hace este tipo de landing para negocios locales reales con sus propios datos."
+    },
+    {
+      "q": "¿Qué tan rápido carga la web de la clínica en el móvil?",
+      "a": "En las mediciones del repositorio, Lighthouse móvil dio entre 98 y 100 en rendimiento y un LCP de 1,0 a 1,9 segundos en la URL publicada."
+    },
+    {
+      "q": "¿Por qué la web usa una letra tan legible?",
+      "a": "Usa Atkinson Hyperlegible, una tipografía pensada para leerse bien, también con baja visión."
+    },
+    {
+      "q": "¿De dónde es la foto del sillón dental?",
+      "a": "Es una foto de Harrison Keely en Wikimedia Commons con licencia CC BY 4.0. El pie enlaza la fuente."
+    },
+    {
+      "q": "¿Qué pasa si envío el formulario sin JavaScript?",
+      "a": "No se envía; la página muestra el teléfono para llamar en su lugar."
+    },
+    {
+      "q": "¿Necesito estar registrado para pedir cita?",
+      "a": "No. Basta con nombre, teléfono y franja; no hay cuentas ni contraseñas."
+    },
+    {
+      "q": "¿Me llamarán para confirmar la hora de la cita?",
+      "a": "Así funciona el flujo de la demo: eliges franja y la clínica te llama para confirmar la hora. Como es ficticia, la llamada no llegará."
+    },
+    {
+      "q": "¿Qué es la ortodoncia y cuánto dura?",
+      "a": "Es el tratamiento para alinear los dientes y corregir la mordida. La duración varía mucho según el caso; el dentista la estima tras estudiarte."
+    },
+    {
+      "q": "¿Qué incluye una revisión dental?",
+      "a": "Normalmente una exploración de dientes y encías, y a veces radiografías, para detectar caries u otros problemas a tiempo."
+    },
+    {
+      "q": "¿Los niños pueden pedir cita en esta clínica?",
+      "a": "La demo no indica atención específica para niños. En una clínica real, pregunta si atienden a menores."
+    },
+    {
+      "q": "¿Qué hago si no puedo ir a mi cita?",
+      "a": "Avisa a la clínica cuanto antes para que te den otra hora. En esta demo no hay citas reales que cambiar."
+    },
+    {
+      "q": "¿Qué es una urgencia dental?",
+      "a": "Un dolor fuerte que no cede, un golpe que rompe o mueve un diente, o una hinchazón en la cara. En esos casos conviene llamar enseguida."
+    },
+    {
+      "q": "¿Puedo pedir cita para blanqueamiento sin hacer antes una revisión?",
+      "a": "Lo habitual es revisar primero, porque caries o encías inflamadas pueden hacer que el blanqueamiento no sea adecuado."
+    }
+  ]
+}
