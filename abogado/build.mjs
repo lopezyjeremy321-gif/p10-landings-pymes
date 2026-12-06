@@ -62,8 +62,8 @@ if (BASE) writeFileSync(join(out, 'styles.css'), cssSrc.replace(/font-display:\s
 for (const d of ['img', 'fonts']) if (existsSync(join(root, 'src', d))) cpSync(join(root, 'src', d), join(out, d), { recursive: true });
 if (existsSync(join(root, 'src/app.js'))) cpSync(join(root, 'src/app.js'), join(out, 'app.js'));
 if (BASE && existsSync(join(root, 'src/orig'))) cpSync(join(root, 'src/orig'), join(out, 'img'), { recursive: true });
-for (const f of ['robots.txt', 'sitemap.xml', 'llms.txt', 'favicon.svg', 'og.jpg', '404.html', 'google894f9d2bb0749bda.html', '82a7a7e989141bcb33c8e323d47e9f6c.txt'].filter((x) => existsSync(join(root, 'src', x)))) {
-  if (['.txt', '.xml', '.svg', '.html'].includes(extname(f))) {
+for (const f of ['robots.txt', 'sitemap.xml', 'llms.txt', 'index.md', 'favicon.svg', 'og.jpg', '404.html', 'google894f9d2bb0749bda.html', '82a7a7e989141bcb33c8e323d47e9f6c.txt'].filter((x) => existsSync(join(root, 'src', x)))) {
+  if (['.txt', '.xml', '.svg', '.html', '.md'].includes(extname(f))) {
     const t = readFileSync(join(root, 'src', f), 'utf8').replaceAll('{{SITE_URL}}', SITE_URL);
     if (f !== '404.html') writeFileSync(join(out, f), t);
   } else cpSync(join(root, 'src', f), join(out, f));
@@ -85,28 +85,37 @@ if (!BASE) {
     "frame-ancestors 'none'",
     'upgrade-insecure-requests',
   ].join('; ');
+  // Con `routes` (no headers/cleanUrls): «/» con Accept: text/markdown tiene que servir index.md ANTES de buscar el archivo,
+  // y eso solo se puede en routes. Se imitan cleanUrls y trailingSlash:false (redirecciones 308 y reescritura a .html).
+  const seguridad = {
+    'Content-Security-Policy': csp,
+    'Strict-Transport-Security': 'max-age=63072000; includeSubDomains',
+    'X-Content-Type-Options': 'nosniff',
+    'X-Frame-Options': 'DENY',
+    'Referrer-Policy': 'strict-origin-when-cross-origin',
+    'Permissions-Policy': 'camera=(), microphone=(), geolocation=(), payment=(), usb=()',
+    'Cross-Origin-Opener-Policy': 'same-origin',
+    'Cross-Origin-Resource-Policy': 'same-origin',
+  };
+  const md = { 'Content-Type': 'text/markdown; charset=utf-8', Vary: 'Accept', 'X-Robots-Tag': 'noindex' };
+  const link = '</llms.txt>; rel="describedby"; type="text/plain", </sitemap.xml>; rel="sitemap"; type="application/xml", </index.md>; rel="alternate"; type="text/markdown"';
   const vercel = {
     framework: null,
     buildCommand: 'node build.mjs',
     outputDirectory: 'dist',
-    cleanUrls: true,
-    trailingSlash: false,
-    headers: [
-      {
-        source: '/(.*)',
-        headers: [
-          { key: 'Content-Security-Policy', value: csp },
-          { key: 'Strict-Transport-Security', value: 'max-age=63072000; includeSubDomains' },
-          { key: 'X-Content-Type-Options', value: 'nosniff' },
-          { key: 'X-Frame-Options', value: 'DENY' },
-          { key: 'Referrer-Policy', value: 'strict-origin-when-cross-origin' },
-          { key: 'Permissions-Policy', value: 'camera=(), microphone=(), geolocation=(), payment=(), usb=()' },
-          { key: 'Cross-Origin-Opener-Policy', value: 'same-origin' },
-          { key: 'Cross-Origin-Resource-Policy', value: 'same-origin' },
-        ],
-      },
-      { source: '/(fonts|img)/(.*)', headers: [{ key: 'Cache-Control', value: 'public, max-age=31536000, immutable' }] },
-      { source: '/app.js', headers: [{ key: 'Cache-Control', value: 'public, max-age=3600' }] },
+    routes: [
+      { src: '/(.*)', headers: seguridad, continue: true },
+      { src: '/(fonts|img)/(.*)', headers: { 'Cache-Control': 'public, max-age=31536000, immutable' }, continue: true },
+      { src: '/app.js', headers: { 'Cache-Control': 'public, max-age=3600' }, continue: true },
+      { src: '/', headers: { Link: link, Vary: 'Accept' }, continue: true },
+      { src: '/', has: [{ type: 'header', key: 'accept', value: '.*text/markdown.*' }], dest: '/index.md', headers: md },
+      { src: '/(.*)\\.md', headers: { 'Content-Type': 'text/markdown; charset=utf-8', 'X-Robots-Tag': 'noindex' }, continue: true },
+      { src: '/(.+)/', status: 308, headers: { Location: '/$1' } },
+      { src: '/(?!google894f9d2bb0749bda)(.+)\\.html', status: 308, headers: { Location: '/$1' } },
+      { handle: 'filesystem' },
+      { src: '/(.+)', dest: '/$1.html', check: true },
+      { handle: 'error' },
+      { src: '/.*', dest: '/404.html', status: 404 },
     ],
   };
   writeFileSync(join(root, 'vercel.json'), JSON.stringify(vercel, null, 2) + '\n');
